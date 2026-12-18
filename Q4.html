@@ -1,0 +1,126 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Course Schedule</title>
+
+    <style>
+        body {
+            background-color: #A5D6A7;
+            font-family: Arial;
+            text-align: center;
+        }
+
+        h1 {
+            color: #1B5E20;
+        }
+
+        table {
+            width: 80%;
+            margin: 30px auto;
+            border-collapse: collapse;
+            background-color: #A5D6A7;
+        }
+
+        caption {
+            font-size: 22px;
+            font-weight: bold;
+            color: #1B5E20;
+            padding: 15px;
+        }
+
+        th {
+            background-color: #1B5E20;
+            color: #A5D6A7;
+            padding: 12px;
+        }
+
+        td {
+            border: 1px solid #1B5E20;
+            padding: 12px;
+            color: #1B5E20;
+        }
+
+        tfoot {
+            background-color: #1B5E20;
+            color: #A5D6A7;
+            font-weight: bold;
+        }
+
+        tfoot td {
+            color: #A5D6A7;
+        }
+
+        tr:hover {
+            background-color: #1B5E20;
+            color: #A5D6A7;
+        }
+
+        tr:hover td {
+            color: #A5D6A7;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>Student Course Schedule</h1>
+
+    <table>
+
+        <caption>Available Course Batches</caption>
+
+        <thead>
+            <tr>
+                <th rowspan="2">Course</th>
+                <th colspan="2">Batch Details</th>
+                <th rowspan="2">Seats</th>
+            </tr>
+
+            <tr>
+                <th>Timing</th>
+                <th>Mode</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td rowspan="2">Java Full Stack</td>
+                <td>10 AM - 12 PM</td>
+                <td>Offline</td>
+                <td>20</td>
+            </tr>
+
+            <tr>
+                <td>4 PM - 6 PM</td>
+                <td>Online</td>
+                <td>15</td>
+            </tr>
+
+            <tr>
+                <td>Data Analytics</td>
+                <td>12 PM - 2 PM</td>
+                <td>Offline</td>
+                <td>25</td>
+            </tr>
+
+            <tr>
+                <td>Web Development</td>
+                <td>2 PM - 4 PM</td>
+                <td>Offline</td>
+                <td>18</td>
+            </tr>
+        </tbody>
+
+        <tfoot>
+            <tr>
+                <td colspan="4">Total Available Seats: 78</td>
+            </tr>
+        </tfoot>
+
+    </table>
+
+</body>
+</html>

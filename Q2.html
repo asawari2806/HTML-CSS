@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Course Preferences</title>
+</head>
+
+<body>
+
+    <h1>Course Preferences Form</h1>
+
+    <form>
+
+        <label>Choose Course:</label>
+        <select name="course" required>
+            <option value="">Select Course</option>
+            <option>Java Full Stack</option>
+            <option>Data Analytics</option>
+            <option>Web Development</option>
+            <option>Software Testing</option>
+        </select>
+
+        <br><br>
+
+        <label>Training Mode:</label>
+        <input type="radio" name="mode" value="Offline" checked>
+        Offline
+
+        <input type="radio" name="mode" value="Online">
+        Online
+
+        <br><br>
+
+        <label>Skills:</label>
+        <input type="checkbox" name="skills" value="HTML"> HTML
+
+        <input type="checkbox" name="skills" value="CSS"> CSS
+
+        <input type="checkbox" name="skills" value="Git"> Git
+
+        <br><br>
+
+        <label>Preferred Start Month:</label>
+        <input type="month" name="month">
+
+        <br><br>
+
+        <label>Preferred Training Week:</label>
+        <input type="week" name="week">
+
+        <br><br>
+
+        <label>Preferred Session Time:</label>
+        <input type="time" name="time"
+        min="09:00" max="18:00" step="1800">
+
+        <br><br>
+
+        <label>Counselling Appointment:</label>
+        <input type="datetime-local" name="appointment">
+
+        <br><br>
+
+        <label>Confidence in HTML:</label>
+        <input type="range" name="confidence"
+        min="0" max="10" value="5" step="1">
+
+        <br><br>
+
+        <label>Favourite Theme Colour:</label>
+        <input type="color" name="colour" value="#008080">
+
+        <br><br>
+
+        <label>Find a Course:</label>
+        <input type="search" name="search"
+        list="courses">
+
+        <datalist id="courses">
+            <option value="Java Full Stack">
+            <option value="Data Analytics">
+            <option value="Web Development">
+            <option value="Software Testing">
+        </datalist>
+
+        <br><br>
+
+        <label>Upload Resume (PDF only):</label>
+        <input type="file" name="resume"
+        accept=".pdf" required>
+
+        <br><br>
+
+        <label>Profile Photo:</label>
+        <input type="file" name="photo"
+        accept="image/*">
+
+        <br><br>
+
+        <label>Address / Comments:</label>
+        <textarea name="comments"
+        rows="4" maxlength="200"></textarea>
+
+        <br><br>
+
+        <input type="checkbox" name="terms"
+        value="accepted" required>
+        I agree to the terms and conditions.
+
+        <br><br>
+
+        <input type="submit" value="Submit">
+
+    </form>
+
+</body>
+</html>

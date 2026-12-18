@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form Validation</title>
+</head>
+
+<body>
+
+    <h1>Student Registration Form</h1>
+
+    <form>
+
+        <label>Full Name:</label>
+        <input type="text" name="name"
+        minlength="3" maxlength="40"
+        pattern="[A-Za-z ]{3,40}"
+        required>
+        <br><br>
+
+        <label>Email:</label>
+        <input type="email" name="email" required>
+        <br><br>
+
+        <label>Mobile Number:</label>
+        <input type="tel" name="mobile"
+        pattern="[0-9]{10}" required>
+        <br><br>
+
+        <label>Password:</label>
+        <input type="password" name="password"
+        minlength="8" maxlength="16"
+        pattern="(?=.*[A-Z])(?=.*[0-9]).{8,16}"
+        required>
+        <br><br>
+
+        <label>Age:</label>
+        <input type="number" name="age"
+        min="18" max="60" step="1" required>
+        <br><br>
+
+        <label>Date of Birth:</label>
+        <input type="date" name="dob" required>
+        <br><br>
+
+        <label>Session Time:</label>
+        <input type="time" name="time"
+        min="09:00" max="18:00" step="1800">
+        <br><br>
+
+        <label>Resume:</label>
+        <input type="file" name="resume"
+        accept=".pdf" required>
+        <br><br>
+
+        <input type="checkbox" name="terms"
+        required>
+        I agree to the terms and conditions.
+
+        <br><br>
+
+        <input type="submit" value="Register">
+        <input type="reset" value="Reset">
+
+    </form>
+
+</body>
+</html>
